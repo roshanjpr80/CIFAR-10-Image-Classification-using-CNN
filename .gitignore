@@ -1,0 +1,24 @@
+# Dataset
+data/
+
+# Model Files
+*.pth
+*.pt
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual Documents
+.virtual_documents/
+
+# Anaconda
+anaconda_projects/
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# Environment
+venv/
+.venv/
+env/
